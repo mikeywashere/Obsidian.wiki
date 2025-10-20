@@ -8,3 +8,4 @@ Project Structure
 |Data Access|EntityFramework|
 |API||
 |Service||
+|Database|SQLite|
