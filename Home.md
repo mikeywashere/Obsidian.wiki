@@ -6,4 +6,5 @@ Project Structure
 |---------|----------|
 |UI|Blazor|
 |Data Access|EntityFramework|
+|API||
 |Service||
